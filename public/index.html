@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#212121">
+  <title>Bảo AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-top">
+        <div class="brand"><span class="brand-mark">✦</span><span>Bảo AI</span></div>
+        <button class="icon-btn mobile-close" id="closeSidebar" aria-label="Đóng menu">×</button>
+      </div>
+      <button class="new-chat" id="newChat">＋ Cuộc trò chuyện mới</button>
+      <div class="history-label">Gần đây</div>
+      <div id="historyList" class="history-list"></div>
+      <div class="side-bottom">
+        <div class="profile"><div class="avatar">B</div><div><strong>Bảo AI</strong><small>Trợ lý cá nhân</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="openSidebar" aria-label="Mở menu">☰</button>
+        <div class="mobile-brand">✦ Bảo AI</div>
+        <div class="model-label">Bảo AI <span>▾</span></div>
+        <button class="icon-btn" id="clearChat" title="Xóa cuộc trò chuyện">⌫</button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-mark">✦</div>
+          <h1>Bạn muốn trò chuyện gì?</h1>
+          <p>Bảo AI luôn sẵn sàng giúp bạn.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Giải thích một chủ đề khó theo cách dễ hiểu">✧ Giải thích dễ hiểu</button>
+            <button class="suggestion" data-prompt="Gợi ý cho tôi một ý tưởng thú vị hôm nay">☼ Ý tưởng mới</button>
+            <button class="suggestion" data-prompt="Giúp tôi lên kế hoạch học tập">▤ Lập kế hoạch học tập</button>
+          </div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+      </section>
+
+      <section class="composer-wrap">
+        <div class="composer">
+          <textarea id="prompt" rows="1" placeholder="Nhắn tin cho Bảo AI..." aria-label="Tin nhắn"></textarea>
+          <div class="composer-actions">
+            <div class="left-actions">
+              <button class="tool-btn" id="voiceBtn" title="Nhập bằng giọng nói">🎙 <span>Giọng nói</span></button>
+              <span id="voiceStatus" class="voice-status"></span>
+            </div>
+            <button class="send-btn" id="sendBtn" aria-label="Gửi tin nhắn">↑</button>
+          </div>
+        </div>
+        <p class="disclaimer">Bảo AI có thể mắc lỗi. Hãy kiểm tra thông tin quan trọng.</p>
+      </section>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
